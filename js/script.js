@@ -9,7 +9,7 @@ const plus=document.querySelector('.plus');
 // Find the note; hiding it keeps the header uncluttered.
 const note=document.querySelector('.newsletter-note');
 // Set menu state; update the body class and visibility so CSS and assistive technology agree.
-function setMenu(open){document.body.classList.toggle('menu-open',open);menu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'Close':'☰ Menu';}
+function setMenu(open){document.body.classList.toggle('menu-open',open);menu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));menuButton.innerHTML=open?'<svg class="rg-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg> Close':'<svg class="rg-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Menu';}
 // Set newsletter state; update visibility and aria-expanded so its state is announced.
 function setNewsletter(open){note.hidden=!open;plus.setAttribute('aria-expanded',String(open));}
 // Handle menu clicks; toggle the drawer and close the note to avoid overlapping panels.
