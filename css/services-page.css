@@ -1,0 +1,24 @@
+/* Services page only */
+.services-page .services-landing{min-height:calc(100vh - 66px);min-height:calc(100svh - 66px);padding:clamp(24px,4vw,60px) 16px 40px;display:grid;grid-template-rows:auto 1fr auto;gap:24px;scroll-margin-top:66px}
+.services-page .services-lead{font:clamp(18px,2vw,28px)/1.2 Georgia,serif;text-align:center;margin:0 auto;max-width:700px}
+.services-page h1{display:flex;align-items:center;justify-content:center;gap:clamp(35px,13vw,240px);font-size:clamp(42px,6vw,100px);font-weight:400;letter-spacing:-.055em;line-height:1;margin:0}
+.services-categories{display:flex;flex-wrap:wrap;gap:12px clamp(20px,3vw,50px);margin-bottom:40px;font-size:clamp(14px,1.1vw,19px)}
+.services-categories a{text-decoration:none}.services-categories a:hover,.services-categories a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.services-introduction p{font:clamp(20px,2vw,30px)/1.25 Georgia,serif;margin:0;letter-spacing:-.025em}
+.services-tile-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:0;width:100%}
+.service-tile{position:relative;display:block;aspect-ratio:1;min-width:0;width:100%;padding:0;border:0;border-radius:0;overflow:hidden;background:var(--tile-color);scroll-margin-top:76px;isolation:isolate}
+.service-tile img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.tile-overlay{position:absolute;inset:0;display:grid;place-items:center;padding:8%;background:color-mix(in srgb,var(--tile-color) 83%,transparent);color:#171410;opacity:0;transition:opacity .3s ease}
+.tile-overlay>span{font-family:Impact,Arial,sans-serif;font-size:clamp(25px,4vw,74px);font-weight:900;line-height:.95;letter-spacing:-.04em;text-align:center;text-transform:uppercase;overflow-wrap:anywhere}
+@media(hover:hover){.service-tile:hover .tile-overlay{opacity:1}}
+.service-tile:focus-visible .tile-overlay,.service-tile[aria-pressed=true] .tile-overlay{opacity:1}.service-tile:focus-visible{outline:3px solid #171410;outline-offset:-5px;z-index:1}
+.services-end{padding:clamp(35px,6vw,90px) 16px;text-align:center}.services-end a{font:clamp(24px,3vw,42px)/1.2 Georgia,serif;text-decoration:none}.services-end a:hover{text-decoration:underline}
+@media(max-width:900px){.tile-overlay>span{font-size:clamp(30px,6vw,65px)}}
+@media(max-width:540px){.services-page .services-landing{padding:24px 12px 30px;gap:20px;min-height:calc(100svh - 66px)}.services-page h1{font-size:clamp(36px,10vw,54px);gap:9vw}.services-break{display:none}.services-categories{display:grid;grid-template-columns:1fr 1fr;margin-bottom:24px;gap:12px}.tile-overlay>span{font-size:clamp(36px,10vw,60px)}}
+@media(prefers-reduced-motion:reduce){.tile-overlay{transition:none}}
+@supports not (background:color-mix(in srgb,red 83%,transparent)){.tile-overlay{background:var(--tile-color)}.service-tile img{opacity:.9}}
+
+/* Match the home page star cursor, only on service category links. */
+@media (hover:hover) and (pointer:fine){.services-page .services-categories a{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath fill='%232a160d' stroke='%23fcfcf8' stroke-width='1.5' d='M16 1l3.7 10.6L31 12l-9 7 3.2 11L16 23.5 6.8 30 10 19 1 12l11.3-.4z'/%3E%3C/svg%3E") 16 16,pointer}}
+
+.service-tile{transition:transform .3s ease,box-shadow .3s ease}.service-tile:hover,.service-tile:focus-within{transform:translateY(-2px);box-shadow:0 8px 20px #2a160d55;z-index:2}.tile-overlay{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:12px 16px;background:var(--tile-color);background:color-mix(in srgb,var(--tile-color) 94%,transparent);text-align:center}.tile-overlay h2{font:900 clamp(20px,2.6vw,44px)/1 Impact,Arial,sans-serif;text-transform:uppercase;margin:0}.tile-overlay p{font-size:14px;line-height:1.25;margin:0}.tile-overlay a{font-size:14px;font-weight:bold;text-decoration:underline;display:inline-flex;align-items:center;gap:4px}.service-tile:focus-within .tile-overlay,.service-tile.is-active .tile-overlay{opacity:1}.tile-toggle{position:absolute;right:8px;bottom:8px;background:#fcfcf8;color:#2a160d;border:0;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;padding:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.service-tile a:focus-visible,.tile-toggle:focus-visible{outline:2px solid #171410;outline-offset:3px}@media(prefers-reduced-motion:reduce){.service-tile{transition:none;transform:none!important}}
