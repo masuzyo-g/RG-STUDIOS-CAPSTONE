@@ -23,3 +23,20 @@
 
 /* Quick contact: keeps the secondary form compact and separate from the questionnaire. */
 .contact-form-section{max-width:850px}.contact-details{max-width:850px}.inquiry-stage #send-status:empty{display:none}
+
+/* Editorial contact concept: regular greeting, compact questionnaire and ASCII artwork. */
+.hello-stage{min-height:0;padding:clamp(65px,10vw,150px) 0 48px;gap:18px}
+.hello-stage h1.hello-split{font-size:clamp(28px,10.5vw,180px);letter-spacing:-.075em;align-items:baseline}
+.hello-static{font-weight:400}.hello-rotator{font-family:Georgia,serif;font-style:italic;font-size:.76em;font-weight:400;letter-spacing:-.065em}
+.hello-bottom{border:0;padding-top:12px}.hello-bottom p{font-size:clamp(18px,2.4vw,32px)}.hello-arrow{width:56px}
+.inquiry-stage{max-width:1300px;padding:32px 0 100px;border-top:1px solid currentColor}
+.inquiry-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,7vw,110px);align-items:center}
+.inquiry-main{min-width:0}.inquiry-progress{margin:0 0 28px;font-variant-numeric:tabular-nums;font-size:13px}.inquiry-progress span{white-space:nowrap}
+.inquiry-progress progress{appearance:none;border:0;background:#e5dfd7;height:2px}.inquiry-progress progress::-webkit-progress-bar{background:#e5dfd7}.inquiry-progress progress::-webkit-progress-value{background:var(--ink);transition:width .35s ease}.inquiry-progress progress::-moz-progress-bar{background:var(--ink)}
+.inquiry-step legend{font-size:clamp(28px,4vw,58px);font-weight:600;margin-bottom:24px}.inquiry-options{grid-template-columns:1fr;gap:8px}
+#questionnaire #contact-form .inquiry-options label{border-radius:999px;padding:12px 20px;min-height:44px;transition:background .2s,color .2s}#questionnaire #contact-form .inquiry-options label:hover:not(:has(input:checked)){background:#eeeae3}
+#questionnaire #contact-form button{border-radius:999px}.inquiry-art{margin:0;display:grid;justify-items:center;gap:12px;min-width:0}.inquiry-art img{width:100%;max-width:540px;height:auto;display:block}.inquiry-art span{font-size:10px;letter-spacing:.13em;text-align:center}.inquiry-step:not([hidden]){animation:question-in .35s ease both}@keyframes question-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.inquiry-layout{grid-template-columns:1fr;gap:24px}.inquiry-art{order:-1}.inquiry-art img{max-width:180px}.inquiry-art span{font-size:8px}.hello-stage{padding-top:65px}.inquiry-stage{padding-bottom:60px}}
+@media(prefers-reduced-motion:reduce){.inquiry-step:not([hidden]){animation:none}.inquiry-progress progress::-webkit-progress-value{transition:none}}
+
+@media(max-width:480px){.hello-stage h1.hello-split{font-size:clamp(26px,10vw,48px)}}
